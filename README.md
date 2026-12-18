@@ -19,7 +19,7 @@ loads (the only network dependency is the `lamejs` encoder, loaded from a CDN).
 
 ## Local development
 
-Since this is plain HTML/JS, you can iterate without deploying to Apps Script at all:
+Because this is plain HTML/JS, you can iterate without deploying to Apps Script at all:
 open `Index.html` directly in a browser, or serve the folder with any static file
 server, to test the grid, playback, and export.
 
